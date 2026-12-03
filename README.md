@@ -142,8 +142,8 @@
 
 ## More
 
-- [squarespace-css-snippets](https://github.com/contactkunaddotech-ctrl/squarespace-css-snippets): ready-to-paste CSS for common Squarespace 7.1 fixes
-- [kunaddo-site](https://github.com/contactkunaddotech-ctrl/kunaddo-site): front-end code from the Kunaddo portfolio website
+- [squarespace-css-snippets](https://github.com/KunaddoDesignStudio/squarespace-css-snippets): ready-to-paste CSS for common Squarespace 7.1 fixes
+- [kunaddo-site](https://github.com/KunaddoDesignStudio/kunaddo-site): front-end code from the Kunaddo portfolio website
 
 ---
 
